@@ -21,6 +21,6 @@ I'm a Chemistry PhD candidate at [Georgia Tech](https://chemistry.gatech.edu/), 
 
 Research areas:
 
-- **Polarizable force field development:** Automated partial charge fitting ([PyMPFIT](https://github.com/shehan807/openff-PyMPFIT)) and ML-based charge assignment ([MMomentA](https://github.com/shehan807/MMomentA)) for fast, transferable polarizable potentials
+- **Polarizable force field development:** Automated partial charge fitting ([PyMPFIT](https://github.com/shehan807/pympfit)) and ML-based charge assignment ([MMomentA](https://github.com/shehan807/MMomentA)) for fast, transferable polarizable potentials
 - **High-throughput ionic liquid screening:** Computational discovery of multimode propellants (_J. Electric Propulsion_, 2026), thermoresponsive IL–water mixtures for desalination, and battery electrolytes via [atomate2](https://github.com/shehan807/atomate2) workflows
 - **Liquid structure & transport:** Statistical mechanics, enhanced sampling, and polarizable MD to compute ionic liquid structure, dynamics, and thermodynamic properties (_JPC B_, 2023; _JPC B_, 2024)

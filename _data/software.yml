@@ -21,8 +21,8 @@ projects:
         color: "#E74C3C"
 
   - id: 2
-    name: "openff-PyMPFIT"
-    url: "https://github.com/shehan807/openff-PyMPFIT"
+    name: "PyMPFIT"
+    url: "https://github.com/shehan807/pympfit"
     description: "Python framework for automated generation of optimized partial charges for molecules"
     role: "Sole Developer"
     languages:
